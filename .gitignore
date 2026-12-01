@@ -1,0 +1,22 @@
+# do not include any parts of adventofcode: [
+# my own long input
+input.txt
+# the sample input right on the page
+aocsample.txt
+# ]. sample inputs i made myself (if any) are just sample.txt or sampleinput.txt, not ignored since not part of aoc
+
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+*.bak
+*.log
+*.tmp
+
+# juuust in case i ever npm (i probably wont)
+node_modules/
+
+# for manual ignoring of things
+ignore_*
