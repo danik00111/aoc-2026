@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
-const rawinput = readFileSync(new URL('./input.txt', import.meta.url), 'utf8').trimEnd();
-/** @type {(0|1)[][]} */ const input = rawinput.split('\n').map(x=>x.split('').map(y=>Number(y=='#')));
+const rawinput = readFileSync(new URL('./sample.txt', import.meta.url), 'utf8').trimEnd();
+// sample .#.##/#.###/##.#./..#.. - a=2, b=6 (+3 1,1s and +1 1,2.).
+/** @type {(0|1)[][]} */ const input = rawinput.split('\n').map(x=>x.split('').map(y=>Number(y=='#'))); // needs no trailing newline!
 
 /** @type {{y:number,x:number}[]} */ const trees = [];
 for(let y=0;y<input.length;y++)
@@ -21,7 +22,7 @@ for(let y=0;y<input.length;y++)
   }
 
   console.log(squarecount);
-}); // no () = doesnt run.
+})();
 // ! do not delete/comment semicolon, otherwise ( ()=>void )()() happens which errors.
 
 (()=>{
