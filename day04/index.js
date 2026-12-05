@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 const rawinput = readFileSync(new URL('./input.txt', import.meta.url), 'utf8').trimEnd();
-const part1input = rawinput                    .split('\n').map(x=>x.split('').map(y=>'roygbv'.split('').indexOf(y)));
-const part2input = rawinput.replaceAll('\n','').split('\n').map(x=>x.split('').map(y=>'roygbv'.split('').indexOf(y)));
+const part1input = rawinput.split('\n').map(x=>x.split('').map(y=>'roygbv'.split('').indexOf(y)));
+const part2input = [part1input.flat()];
 
 /**
  * @param {number[][]} input numbers from 0 to 5 for colors, -1 for wildcards
